@@ -32,11 +32,11 @@ b) Alternatively, it is possible to run the recipe by submitting a sbatch job. T
 
 ```sbatch esmvaltool_singularity.job```
 
-c) we can as well run the recipe in a Python API. 
+c) we can as well run the recipe in a [Python API](https://github.com/HannahGaenslen/esmvaltool-cerfacs/wiki/ESMValTool-Python-API-on-Scylla-server). 
 ```
 from esmvalcore._main import ESMValTool
 esm = ESMValTool()
 esm.run(recipe, **kwargs)
 ```
-This function is very versatile in its arguments. An argument can be e.g. any key from the config-user file such as search_esgf or output_dir or useful booleans like skip_nonexistent which indicates to skip not available datasets. With check_level it is possible to customize the data checker strictness, meaning that one can control which issues are interpreted as errors. One can find the exhaustive list of possible arguments by having a look in esmvalcore in the class ESMValTool function run.
+This function is very versatile in its arguments. An argument can be e.g. any key from the config-user file such as search_esgf or output_dir or useful booleans like skip_nonexistent which indicates to skip not available datasets. With check_level it is possible to [customize the data checker strictness](https://docs.esmvaltool.org/projects/ESMValCore/en/latest/develop/fixing_data.html#customizing-checker-strictness), meaning that one can control which issues are interpreted as errors. One can find the exhaustive list of possible arguments by having a look in [esmvalcore in the class ESMValTool function run](https://github.com/ESMValGroup/ESMValCore/blob/main/esmvalcore/_main.py#L283).
 
