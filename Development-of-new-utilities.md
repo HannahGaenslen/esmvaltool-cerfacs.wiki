@@ -60,7 +60,7 @@ The `atlas.py` script provides the functionality of creating an atlas of ESMValT
 
 With the `atlas.py` script there comes a template of the website `templates/atlas_template.html` in which the tree view is later inserted. 
 ```
-python atlas.py path/to/output/dir
+python atlas.py path/to/output/dir/ending/with/esmvaltool/output
 ```
 The only two requirements to directory are that it needs to have some tree structure and that on the lowest level an html file named index.html exists. 
 
