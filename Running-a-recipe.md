@@ -16,7 +16,7 @@ The chosen recipes can afterwards be downloaded by
 
 # Executing a recipe
 
-To run a recipe a user configuration file is necessary config-user.yml. In this file information about the input data path and the output directory is defined. It also specifies additional directories, for auxiliary variables, and data which possibly was downloaded from ESGF. A parameter enables to decide whether to search data on ESGF or not. For using ESGF an extra file with login parameters is needed ( esgf-pyclient.yml). 
+To run a recipe a [user configuration file](https://docs.esmvaltool.org/projects/ESMValCore/en/latest/quickstart/configure.html#user-configuration-file) is necessary `config-user.yml`. In this file information about the input data path and the output directory is defined. It also specifies additional directories, for auxiliary variables, and data which possibly was downloaded from ESGF. A parameter enables to decide whether to search data on ESGF or not. For using ESGF an extra file with login parameters is needed ([`esgf-pyclient.yml`](https://docs.esmvaltool.org/projects/ESMValCore/en/latest/quickstart/configure.html#configuration-file)). 
 The recipe can be executed in three ways:
 
 a) by calling esmvaltool directly from the terminal prompt:
