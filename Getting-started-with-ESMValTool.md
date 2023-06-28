@@ -1,0 +1,1 @@
+Some good sources to get started with the ESMValTool are the [ESMValTool documentation](https://docs.esmvaltool.org/en/latest/index.html) and its [tutorial](https://tutorial.esmvaltool.org/).
