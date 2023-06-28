@@ -1,6 +1,6 @@
 The goal of developing new ESMValTool overlaying utilities was to easily monitor and evaluate several simulations from different projects. The approach of doing so was to build an automatic and systemized workflow to execute a set of useful recipes. And also combining this with an atlas to browse through the results in an organized and comprehensive way.
 
-<img width="452" alt="image" src="https://github.com/HannahGaenslen/esmvaltool-cerfacs/assets/131670170/aa7c09a2-6df0-4498-bcdb-0f28d46d540f">
+<img width="600" alt="image" src="https://github.com/HannahGaenslen/esmvaltool-cerfacs/assets/131670170/aa7c09a2-6df0-4498-bcdb-0f28d46d540f">
 
 This sketch gives an overview of how the workflow, which works under the ESMValTool API, is intended. The initial point is a single dataset, e.g. a model which you might like to monitor, and a list of recipes that should be executed with the defined dataset. The Python script `populate_recipe.py` takes those inputs and replaces the existing dataset info in the listed recipes by the one requested. The modified recipes are executed by the Python script and the output is saved to a dataset-specific repository. In the next step, a native ESMValTool functionality (`summarize.py`) is used to build a webpage overviewing the whole output (i.e. result of the requested recipies) of the specified dataset. 
 These two steps can be repeated for several datasets and in the end summarized to an atlas by using `atlas.py`.
@@ -12,7 +12,7 @@ Since the recipes are yaml files feeding the dataset information can be easily d
 
 The following sketch shows how the tool script `populate_recipe.py` works. 
 
-<img width="452" alt="image" src="https://github.com/HannahGaenslen/esmvaltool-cerfacs/assets/131670170/3dd8f442-3af8-476e-8cb0-6559c8902aec">
+<img width="600" alt="image" src="https://github.com/HannahGaenslen/esmvaltool-cerfacs/assets/131670170/3dd8f442-3af8-476e-8cb0-6559c8902aec">
 
 The dataset of choice needs to be defined in the header of the python script (line 26).
 ```
