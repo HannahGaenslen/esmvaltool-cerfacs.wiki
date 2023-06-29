@@ -38,7 +38,7 @@ Overview of all the options for `populate_recipe.py`:
 | Argument      | Help          |
 | ------------- | ------------- |
 | --search_esgf, -s  | ever/when_missing/always, default: config_user  |
-| --output_dir, -o  | ustom output directory or None (config-user default), default: dataset specific dir  |
+| --output_dir, -o  | custom output directory or None (config-user default), default: dataset specific dir  |
 | --jobfile, -j	  | creates a sbatch jobfile, if not applied modified recipes are submitted directly  |
 
 To summarize: In order to fill a set of recipes (in this example two) with a dataset and run it from esmvaltool python API execute:
