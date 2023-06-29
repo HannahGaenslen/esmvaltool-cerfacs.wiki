@@ -23,7 +23,7 @@ dataset = {
     'project': 'CMIP6', 
     'dataset': 'CNRM-ESM2-1', 
     'exp': 'historical', 
-    'ensemble': 'r(1:5)i1p1f2', 
+    'ensemble': 'r1i1p1f2', 
     'grid': 'gr'
 }
 ```
